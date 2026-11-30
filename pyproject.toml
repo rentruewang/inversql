@@ -54,9 +54,7 @@ line-length = 88
 profile = "black"
 
 [tool.pyrefly]
-ignore-missing-imports = [
-    "torchcodec",
-]
+ignore-missing-imports = []
 check-unannotated-defs = true
 infer-return-types = "checked" 
 
