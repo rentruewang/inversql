@@ -268,7 +268,7 @@ class _AndOrExprMixin(Expr, abc.ABC):
     CLS_OP: typing.ClassVar[cabc.Callable[[cabc.Iterable[bool]], bool]]
     "Either `any` or `all`."
 
-    SYMPY_CLS: typing.ClassVar[type[sympy.Expr]]
+    SYMPY_CLS: typing.ClassVar[type]
     "Either `sympy.And` or `sympy.Or`."
 
     exprs: cabc.Sequence[Expr]
@@ -332,9 +332,9 @@ class AndExpr(_AndOrExprMixin):
     "`left & right` expression."
 
     OP_NAME = "&"
-    CLS_BIN_OP: typing.ClassVar = operator.and_
-    CLS_OP: typing.ClassVar = all
-    SYMPY_CLS: typing.ClassVar = sympy.And
+    CLS_BIN_OP = operator.and_
+    CLS_OP = all
+    SYMPY_CLS = sympy.And
 
     def __init__(self, *exprs: Expr):
         super().__init__(*exprs)
@@ -346,9 +346,9 @@ class OrExpr(_AndOrExprMixin):
     "`left | right` expression."
 
     OP_NAME = "|"
-    CLS_BIN_OP: typing.ClassVar = operator.or_
-    CLS_OP: typing.ClassVar = any
-    SYMPY_CLS: typing.ClassVar = sympy.Or
+    CLS_BIN_OP = operator.or_
+    CLS_OP = any
+    SYMPY_CLS = sympy.Or
 
     def __init__(self, *exprs: Expr):
         super().__init__(*exprs)

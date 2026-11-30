@@ -33,10 +33,8 @@ dev = [
     "pytest-xdist>=3.7.0",
     "pytest-sugar>=1.0.0",
     "pytest-testmon>=2.2.0",
-    "autoflake>=2.3.1",
     "black[jupyter]>=25.1.0",
     "isort>=6.0.1",
-    "mypy>=1.16.0",
     "pip>=25.1.1",
     "ipython>=9.3.0",
     "ipykernel>=7.2.0",
@@ -46,15 +44,8 @@ dev = [
     "setuptools>=84.0.0",
     "gitpython>=3.1.61",
     "pre-commit>=4.7.0",
+    "pyrefly>=1.5.0",
 ]
-
-[tool.autoflake]
-in-place = true
-recursive = true
-exclude = "__init__.py"
-expand-star-imports = true
-remove-all-unused-imports = true
-remove-duplicate-keys = true
 
 [tool.black]
 line-length = 88
@@ -62,17 +53,15 @@ line-length = 88
 [tool.isort]
 profile = "black"
 
-[tool.mypy]
-show_error_codes = true
-check_untyped_defs = true
-
-# Skipping analysis for some modules because they are not typed.
-[[tool.mypy.overrides]]
-module = [
-    "sklearn.*",
-    "sympy.*",
+[tool.pyrefly]
+ignore-missing-imports = [
+    "torchcodec",
 ]
-ignore_missing_imports = true
+check-unannotated-defs = true
+infer-return-types = "checked" 
+
+[tool.pyrefly.errors]
+unused-import = "error" 
 
 [tool.pytest]
 addopts = [
@@ -91,4 +80,3 @@ testpaths = [
 
 [tool.pdm.build]
 run-setuptools = true
-
