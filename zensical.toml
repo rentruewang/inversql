@@ -1,0 +1,24 @@
+[project]
+site_name = "InverSQL"
+site_url = "https://inversql.rentruewang.com/"
+repo_url = "https://github.com/rentruewang/inversql"
+repo_name = "rentruewang/inversql"
+
+nav = [
+  { "README" = "index.md" },
+  { "Development" = [
+    { "Contributing" = "CONTRIBUTING.md" },
+    { "Code of Conduct" = "CODE_OF_CONDUCT.md" },
+    { "License" = "LICENSE.md" },
+  ] },
+]
+
+[project.theme]
+logo = "assets/logo.svg"
+favicon = "assets/logo.svg"
+features = ["navigation.tabs"]
+
+[project.markdown_extensions]
+md_in_html = {}
+pymdownx.snippets.base_path = ["."]
+pymdownx.snippets.check_paths = true
