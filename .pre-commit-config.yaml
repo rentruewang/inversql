@@ -1,0 +1,7 @@
+repos:
+  - repo: https://github.com/pdm-project/pdm
+    rev: 2.29.8
+    hooks:
+      - id: pdm-export
+        args: [--prod, --self, --no-hashes, -o, requirements.txt]
+        files: ^(pdm\.lock|pyproject\.toml)$
