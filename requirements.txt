@@ -12,6 +12,7 @@ black[jupyter]==26.5.1
 blinker==1.9.0
 certifi==2026.7.22
 cffi==2.1.1; implementation_name == "pypy"
+cfgv==3.5.0
 charset-normalizer==3.5.1
 click==8.5.0
 colorama==0.4.6; sys_platform == "win32"
@@ -21,14 +22,17 @@ coverage[toml]==7.15.4
 cycler==0.12.1
 cython==3.3.0
 debugpy==1.8.21
+distlib==0.4.4
 execnet==2.1.2
 executing==2.2.1
 fastjsonschema==2.22.2
+filelock==4.3.2
 fonttools==4.63.0
 gitdb==4.0.12
 gitpython==3.1.61
 h11==0.16.0
 httptools==0.8.0
+identify==2.6.20
 idna==3.19
 iniconfig==2.3.0
 ipykernel==7.3.0
@@ -60,6 +64,7 @@ mypy-extensions==1.1.0
 narwhals==2.25.0
 nbformat==5.11.1
 nest-asyncio2==1.7.2
+nodeenv==1.12.0
 numpy==2.5.2
 nvidia-nccl-cu13==2.31.2; platform_system == "Linux"
 packaging==26.3
@@ -71,6 +76,7 @@ pillow==12.3.0
 pip==26.2.1
 platformdirs==4.11.4
 pluggy==1.6.0
+pre-commit==4.7.0
 prompt-toolkit==3.0.53
 protobuf==7.36.0
 psutil==7.2.2
@@ -88,6 +94,7 @@ pytest-sugar==1.1.1
 pytest-testmon==2.2.0
 pytest-xdist==3.8.0
 python-dateutil==2.9.0.post0
+python-discovery==1.9.9
 python-multipart==0.0.32
 pytokens==0.4.1
 pyyaml==6.0.3
@@ -118,7 +125,9 @@ tzdata==2026.3; sys_platform == "emscripten" or sys_platform == "win32"
 uc-micro-py==2.0.0
 urllib3==2.7.0
 uvicorn==0.52.4
+virtualenv==21.15.14
 watchdog==6.0.0
 wcwidth==0.8.2
 websockets==16.1.1
 xgboost==3.4.1
+.  # this package

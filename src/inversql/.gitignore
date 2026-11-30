@@ -1,0 +1,3 @@
+# This is the python package, ignore auto generated files.
+*.c
+*.so

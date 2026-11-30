@@ -45,6 +45,7 @@ dev = [
     "cython>=3.3.0",
     "setuptools>=84.0.0",
     "gitpython>=3.1.61",
+    "pre-commit>=4.7.0",
 ]
 
 [tool.autoflake]
