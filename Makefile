@@ -5,6 +5,7 @@ PYTEST_FLAGS :=
 PYTHON_VERSION :=
 CHECK :=
 CHECK_FLAG := $(if $(CHECK),--check,)
+PYREFLY_ARGS := 
 
 # Running in GitHub Actions
 ifeq ($(GITHUB_ACTIONS),true)
@@ -48,14 +49,11 @@ sync:
 pytest:
 	@$(SH) pdm run pytest $(PYTEST_FLAGS)
 
-autoflake:
-	@$(SH) pdm run autoflake . $(CHECK_FLAG)
-
 black:
 	@$(SH) pdm run black . $(CHECK_FLAG)
 
 isort:
 	@$(SH) pdm run isort . $(CHECK_FLAG)
 
-mypy:
-	@$(SH) pdm run mypy --install-types --non-interactive src
+pyrefly:
+	@$(SH) pdm run pyrefly check src notebooks tests $(PYREFLY_ARGS)

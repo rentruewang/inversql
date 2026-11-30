@@ -9,6 +9,7 @@ from collections import abc as cabc
 
 import numpy as np
 import sympy
+from numpy import typing as npt
 from sklearn import tree
 from sklearn.utils import validation
 
@@ -206,6 +207,15 @@ class LeafNode(TreeNode):
         return functools.reduce(AndExpr, expressions)
 
 
+@typing.runtime_checkable
+class _ClfTree(typing.Protocol):
+    node_count: int
+    children_left: npt.ArrayLike
+    children_right: npt.ArrayLike
+    threshold: npt.ArrayLike
+    feature: npt.ArrayLike
+
+
 def sklearn_binary_tree_to_nodes(clf: tree.DecisionTreeClassifier) -> TreeNode:
     "Convert a binary sklearn decision tree to our `TreeNode`."
 
@@ -216,6 +226,7 @@ def sklearn_binary_tree_to_nodes(clf: tree.DecisionTreeClassifier) -> TreeNode:
             f"Only binary decision trees are supported here. Got {clf.classes_}"
         )
 
+    assert isinstance(clf.tree_, _ClfTree)
     num_nodes = clf.tree_.node_count
     num_feats = clf.n_features_in_
 
