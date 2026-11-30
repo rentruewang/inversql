@@ -48,12 +48,11 @@ The documentation string style follows the Google style format specified [here](
 
 ### Formatting
 
-Use `autoflake`, `isort`, `black` for consistent formatting.
+Use `isort`, `black` for consistent formatting.
 
 Prior to commiting, please run the following commands:
 
 ```bash
-autoflake .
 isort .
 black .
 ```
@@ -72,8 +71,8 @@ Where `[]` denotes optional in the above commit message. `{emoji}` should be a r
 
 ### Typing
 
-Be sure to run `mypy` prior to submitting! There can be issue with `mypy` not finding libraries. The command I use for checking is
+Be sure to run `pyrefly` prior to submitting! There can be issue with `pyrefly` not finding libraries. The command I use for checking is
 
 ```bash
-mypy .
+pyrefly .
 ```
