@@ -48,6 +48,7 @@ jupytext==1.19.7
 kiwisolver==1.5.1
 lightgbm==4.7.0
 linkify-it-py==2.2.0
+markdown==3.11.4
 markdown-it-py[linkify]==4.3.0
 markupsafe==3.0.4
 matplotlib==3.11.2
@@ -81,6 +82,7 @@ pyarrow==26.0.1
 pycparser==3.12; implementation_name == "pypy"
 pydeck==0.9.3
 pygments==2.21.0
+pymdown-extensions==13.1.2
 pyparsing==3.3.3
 pyrefly==1.5.0
 pytest==9.2.0
@@ -111,6 +113,7 @@ termcolor==3.3.0
 textual==8.2.8
 threadpoolctl==3.8.0
 tokenize-rt==6.2.0
+tomli==2.5.0
 tornado==6.6.1
 traitlets==5.16.1
 typing-extensions==4.16.0
@@ -122,4 +125,6 @@ watchdog==7.1.1
 wcwidth==0.9.5
 websockets==17.4
 xgboost==3.4.1
+zensical==0.1.4
+zensical-ui==0.0.44
 .  # this package

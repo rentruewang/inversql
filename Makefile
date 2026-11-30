@@ -57,3 +57,6 @@ isort:
 
 pyrefly:
 	@$(SH) pdm run pyrefly check src notebooks tests $(PYREFLY_ARGS)
+
+web:
+	@$(SH) pdm run zensical build --clean
