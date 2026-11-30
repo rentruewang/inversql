@@ -3,5 +3,5 @@ repos:
     rev: 2.29.8
     hooks:
       - id: pdm-export
-        args: [--prod, --self, --no-hashes, -o, requirements.txt]
+        args: [--self, --no-hashes, -o, requirements.txt]
         files: ^(pdm\.lock|pyproject\.toml)$
