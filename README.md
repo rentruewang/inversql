@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" markdown="1">
 <img src="./assets/logo.svg">
 
 <br>
@@ -10,6 +10,9 @@
 ![PyPI](https://img.shields.io/pypi/v/inversql)
 ![MIT](https://img.shields.io/badge/license-MIT-blue)
 [![](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)][demo]
+
+<a class="md-button md-button--primary" href="https://inversql.streamlit.app">Live Demo</a>
+<a class="md-button" href="#demo-gif">Quick Demo GIF</a>
 
 <a id="inversql"></a> <h1> 🔄 InverSQL </h1>
 </div>
